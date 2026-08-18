@@ -9,7 +9,7 @@
 "Incident Response" (https://img.shields.io/badge/Practice-Incident%20Response-green)
 "Status" (https://img.shields.io/badge/Status-Completed-success)
 
-##📌 Project Overview
+### 📌 Project Overview
 
 This project demonstrates a simulated network security incident investigation using TCPDump, followed by a structured security hardening process.
 
