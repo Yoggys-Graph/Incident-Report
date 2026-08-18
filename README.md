@@ -409,15 +409,16 @@ The exact ATT&CK mapping should be based on the evidence collected rather than a
 
 ### 📈 Before vs After Hardening
 
-Security Area| Before| After
-Firewall| Inconsistent rules| UFW policy enforced
-Exposed Services| Multiple| Reduced
-SSH| Default configuration| Hardened
-Root Login| Reviewed| Disabled
-Authentication| Reviewed| SSH keys preferred
-System Updates| Pending| Updated
-Network Monitoring| Manual| TCPDump-based investigation
-Logging| Basic| Reviewed during investigation
+| Security Area | Before | After |
+|---|---|---|
+| Firewall | Inconsistent rules | UFW policy enforced |
+| Exposed Services | Multiple | Reduced SSH |
+| Default configuration | Hardened
+Root Login | Reviewed | 
+| Disabled Authentication | Reviewed | SSH keys preferred |
+| System Updates | Pending | Updated
+Network Monitoring |
+| Manual | TCPDump-based investigation Logging | Basic | Reviewed during investigation |
 
 ---
 
