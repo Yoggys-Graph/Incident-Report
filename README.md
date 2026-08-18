@@ -13,7 +13,7 @@
 
 ---
 
-### 📌 Project Overview
+## 📌 Project Overview
 
 This project demonstrates a simulated network security incident investigation using TCPDump, followed by a structured security hardening process.
 
@@ -41,7 +41,7 @@ Incident Report
 
 ---
 
-### 🎯 Objectives
+## 🎯 Objectives
 
 The primary objectives were to:
 
@@ -58,7 +58,7 @@ The primary objectives were to:
 
 ---
 
-### 🧪 Lab Environment
+## 🧪 Lab Environment
 
 | Component | Configuration |
 |---|---|
@@ -71,11 +71,11 @@ The primary objectives were to:
 | Virtualization | VirtualBox/VMware |
 | Network | Isolated lab network |
 
-«⚠️ Disclaimer: All malicious or suspicious activity described in this project was performed in an authorized and isolated laboratory environment. No real-world systems were targeted.»
+<p>⚠️ Disclaimer: All malicious or suspicious activity described in this project was performed in an authorized and isolated laboratory environment. No real-world systems were targeted.</p>
 
 ---
 
-###🚨 Simulated Incident
+## 🚨 Simulated Incident
 
 Incident ID
 
@@ -103,7 +103,7 @@ Linux-based laboratory server.
 
 ---
 
-### 📝 Executive Summary
+## 📝 Executive Summary
 
 During routine network monitoring, unusual TCP connection activity was identified against a Linux server in the laboratory environment.
 
@@ -117,7 +117,7 @@ No real-world system or unauthorized production environment was involved.
 
 ---
 
-### 🔎 Detection
+## 🔎 Detection
 
 The investigation began after observing an unusual increase in TCP connection attempts.
 
@@ -178,7 +178,7 @@ Repeated SYN attempts against multiple destination ports can indicate reconnaiss
 
 ---
 
-###🔬 Example Traffic Analysis
+## 🔬 Example Traffic Analysis
 
 Example simulated traffic:
 
@@ -200,7 +200,7 @@ The activity required additional investigation before determining whether it rep
 
 ---
 
-### 🧭 Investigation Methodology
+## 🧭 Investigation Methodology
 
 The investigation followed these stages:
 
@@ -242,9 +242,9 @@ The server's attack surface was reduced through service and configuration harden
 
 ---
 
-### 🧰 Security Hardening
+## 🧰 Security Hardening
 
-1. Review Listening Services
+###1. Review Listening Services
 
 sudo ss -tulnp
 
@@ -257,7 +257,7 @@ Unexpected services were investigated.
 
 ---
 
-🔥 2. Configure UFW
+###🔥 2. Configure UFW
 
 Check firewall status:
 
@@ -292,7 +292,7 @@ sudo ufw status numbered
 
 ---
 
-🔐 3. SSH Hardening
+###🔐 3. SSH Hardening
 
 Review SSH configuration:
 
@@ -317,7 +317,7 @@ sudo systemctl restart ssh
 
 ---
 
-👤 4. User Account Review
+###👤 4. User Account Review
 
 List local users:
 
@@ -331,7 +331,7 @@ Remove unnecessary accounts and ensure users have only the privileges required f
 
 ---
 
-📦 5. System Updates
+###📦 5. System Updates
 
 Update package information:
 
@@ -345,7 +345,7 @@ Security updates help reduce exposure to known vulnerabilities.
 
 ---
 
-🧹 6. Disable Unnecessary Services
+###🧹 6. Disable Unnecessary Services
 
 Identify active services:
 
@@ -361,7 +361,7 @@ sudo systemctl disable <service>
 
 ---
 
-📊 7. Review Authentication Logs
+###📊 7. Review Authentication Logs
 
 Ubuntu authentication logs can be examined with:
 
@@ -375,7 +375,7 @@ This helps identify potential brute-force activity.
 
 ---
 
-### 🛡️ MITRE ATT&CK Mapping
+## 🛡️ MITRE ATT&CK Mapping
 
 The simulated activity can be mapped to relevant MITRE ATT&CK concepts.
 
@@ -390,7 +390,7 @@ The exact ATT&CK mapping should be based on the evidence collected rather than a
 
 ---
 
-### 📅 Incident Timeline
+## 📅 Incident Timeline
 
 09:10 — Unusual network activity detected
 09:12 — TCPDump capture initiated
@@ -409,7 +409,7 @@ The exact ATT&CK mapping should be based on the evidence collected rather than a
 
 ---
 
-### 📈 Before vs After Hardening
+## 📈 Before vs After Hardening
 
 | Security Area | Before | After |
 |---|---|---|
@@ -424,7 +424,7 @@ The exact ATT&CK mapping should be based on the evidence collected rather than a
 
 ---
 
-### 🔍 Validation
+## 🔍 Validation
 
 After hardening, network traffic was captured again:
 
@@ -452,7 +452,7 @@ The goal was to confirm that:
 
 ---
 
-### 🧠 Key Findings
+## 🧠 Key Findings
 
 The investigation demonstrated that:
 
@@ -466,7 +466,7 @@ The investigation demonstrated that:
 
 ---
 
-### 🛠️ Tools Used
+## 🛠️ Tools Used
 
 - TCPDump — Network packet capture and analysis
 - Wireshark — Packet visualization and deeper protocol analysis
@@ -480,7 +480,7 @@ The investigation demonstrated that:
 
 ---
 
-### 📸 Evidence
+## 📸 Evidence
 
 Add screenshots from your own authorized lab environment.
 
@@ -504,7 +504,7 @@ Listening Services
 
 ---
 
-### 🎓 Skills Demonstrated
+## 🎓 Skills Demonstrated
 
 This project demonstrates practical experience with:
 
@@ -545,7 +545,7 @@ Security Operations
 
 ---
 
-### 💡 Lessons Learned
+## 💡 Lessons Learned
 
 This investigation reinforced the importance of combining network-level visibility with host-level security controls.
 
@@ -555,7 +555,7 @@ Security hardening is also most effective when it follows an evidence-based asse
 
 ---
 
-### 🚀 Future Improvements
+## 🚀 Future Improvements
 
 Future versions of this project could include:
 
@@ -572,7 +572,7 @@ Future versions of this project could include:
 
 ---
 
-### ⚠️ Ethical & Legal Notice
+## ⚠️ Ethical & Legal Notice
 
 This project was created for educational and authorized cybersecurity testing purposes.
 
@@ -582,7 +582,7 @@ Never use these techniques against unauthorized systems or networks.
 
 ---
 
-### 👨‍💻 Author
+## 👨‍💻 Author
 
 Yoggys Digital Graph
 
@@ -596,7 +596,7 @@ Portfolio:
 
 ---
 
-### ⭐ Portfolio Value
+## ⭐ Portfolio Value
 
 This project demonstrates the ability to move beyond simply running cybersecurity tools and instead follow a complete security workflow:
 
