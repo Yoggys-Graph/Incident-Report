@@ -21,7 +21,7 @@ The objective was to capture and analyze network traffic, identify suspicious co
 
 <p align="center">
 The project follows a simplified SOC/Incident Response workflow:
-
+      
 Network Traffic
       ↓
 Packet Capture
@@ -73,7 +73,7 @@ The primary objectives were to:
 | Virtualization | VirtualBox/VMware |
 | Network | Isolated lab network |
 
-<p>⚠️ Disclaimer: All malicious or suspicious activity described in this project was performed in an authorized and isolated laboratory environment. No real-world systems were targeted.</p>
+>⚠️ Disclaimer: All malicious or suspicious activity described in this project was performed in an authorized and isolated laboratory environment. No real-world systems were targeted.
 
 ---
 
@@ -290,7 +290,7 @@ Verify:
 
 sudo ufw status numbered
 
-<p>Only expose services that are actually required.</p>
+>Only expose services that are actually required.
 
 ---
 
@@ -315,7 +315,7 @@ If the configuration passes validation:
 
 sudo systemctl restart ssh
 
-«Before disabling password authentication, ensure that working SSH-key authentication has already been configured.»
+>Before disabling password authentication, ensure that working SSH-key authentication has already been configured.
 
 ---
 
@@ -490,11 +490,11 @@ Recommended evidence:
 
 TCPDump Capture
 
-![TCPDump Capture](evidence/tcpdump-output.png)
+![TCPDump Capture](https://github.com/Yoggys-Graph/SIEM-Dashboard/blob/main/assets/Cybersecurity-Projects-9.png)
 
 Wireshark Analysis
 
-![Wireshark Analysis](evidence/wireshark-analysis.png)
+![Wireshark Analysis](https://github.com/Yoggys-Graph/SIEM-Dashboard/blob/main/assets/Cybersecurity-Projects-8.png)
 
 Firewall Configuration
 
