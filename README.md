@@ -1,7 +1,7 @@
 # Incedent-Report
 
 <div align="center">
-## 🔐 TCPDump Network Incident Investigation & Security Hardening
+🔐 TCPDump Network Incident Investigation & Security Hardening
 
 ![Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-red)
 ![Network](https://img.shields.io/badge/Focus-Network%20Security-blue)
