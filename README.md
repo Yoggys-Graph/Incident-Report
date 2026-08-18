@@ -9,7 +9,7 @@
 "Incident Response" (https://img.shields.io/badge/Practice-Incident%20Response-green)
 "Status" (https://img.shields.io/badge/Status-Completed-success)
 
-###📌 Project Overview
+### 📌 Project Overview
 
 This project demonstrates a simulated network security incident investigation using TCPDump, followed by a structured security hardening process.
 
@@ -128,9 +128,9 @@ Traffic was then reviewed for unusual source/destination relationships, repeated
 
 ---
 
-##🖥️ TCPDump Investigation
+🖥️ TCPDump Investigation
 
-###1. Identify Network Interfaces
+1. Identify Network Interfaces
 
 ip addr
 
@@ -143,7 +143,7 @@ The relevant interface was selected for packet capture.
 
 ---
 
-###2. Capture TCP Traffic
+2. Capture TCP Traffic
 
 sudo tcpdump -i eth0 tcp
 
@@ -151,7 +151,7 @@ This filters the capture to TCP traffic.
 
 ---
 
-###3. Monitor Specific Ports
+3. Monitor Specific Ports
 
 Example:
 
@@ -163,7 +163,7 @@ sudo tcpdump -i eth0 'tcp port 22 or tcp port 80 or tcp port 443'
 
 ---
 
-###4. Investigate SYN Packets
+4. Investigate SYN Packets
 
 A SYN packet can indicate the beginning of a TCP connection.
 
@@ -239,7 +239,7 @@ The server's attack surface was reduced through service and configuration harden
 
 ### 🧰 Security Hardening
 
-####1. Review Listening Services
+1. Review Listening Services
 
 sudo ss -tulnp
 
@@ -252,7 +252,7 @@ Unexpected services were investigated.
 
 ---
 
-####🔥 2. Configure UFW
+🔥 2. Configure UFW
 
 Check firewall status:
 
@@ -287,7 +287,7 @@ sudo ufw status numbered
 
 ---
 
-####🔐 3. SSH Hardening
+🔐 3. SSH Hardening
 
 Review SSH configuration:
 
@@ -312,7 +312,7 @@ sudo systemctl restart ssh
 
 ---
 
-####👤 4. User Account Review
+👤 4. User Account Review
 
 List local users:
 
@@ -326,7 +326,7 @@ Remove unnecessary accounts and ensure users have only the privileges required f
 
 ---
 
-####📦 5. System Updates
+📦 5. System Updates
 
 Update package information:
 
@@ -340,7 +340,7 @@ Security updates help reduce exposure to known vulnerabilities.
 
 ---
 
-####🧹 6. Disable Unnecessary Services
+🧹 6. Disable Unnecessary Services
 
 Identify active services:
 
@@ -356,7 +356,7 @@ sudo systemctl disable <service>
 
 ---
 
-####📊 7. Review Authentication Logs
+📊 7. Review Authentication Logs
 
 Ubuntu authentication logs can be examined with:
 
