@@ -1,8 +1,8 @@
 # Incedent-Report
 
+<div align="center">
 ## 🔐 TCPDump Network Incident Investigation & Security Hardening
 
-<div align="centre">
 "Cybersecurity" ![Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-red)
 "Network Security" ![Network](https://img.shields.io/badge/Focus-Network%20Security-blue)
 "TCPDump" ![TCPdump](https://img.shields.io/badge/Tool-TCPDump-orange)
@@ -10,6 +10,8 @@
 "Incident Response" ![Incident](https://img.shields.io/badge/Practice-Incident%20Response-green)
 "Status" ![Status](https://img.shields.io/badge/Status-Completed-success)
 </div>
+
+---
 
 ### 📌 Project Overview
 
