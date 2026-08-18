@@ -60,15 +60,16 @@ The primary objectives were to:
 
 ### 🧪 Lab Environment
 
-Component| Configuration
-Operating System| Ubuntu Linux
-Network Analysis| TCPDump
-Packet Analysis| TCPDump / Wireshark
-Firewall| UFW
-Log Analysis| Linux system logs
-Attack Simulation| Controlled lab environment
-Virtualization| VirtualBox/VMware
-Network| Isolated lab network
+| Component | Configuration |
+|---|---|
+| Operating System | Ubuntu Linux |
+| Network Analysis | TCPDump |
+| Packet Analysis | TCPDump / Wireshark |
+| Firewall | UFW |
+| Log Analysis | Linux system logs |
+| Attack Simulation | Controlled lab environment |
+| Virtualization | VirtualBox/VMware |
+| Network | Isolated lab network |
 
 «⚠️ Disclaimer: All malicious or suspicious activity described in this project was performed in an authorized and isolated laboratory environment. No real-world systems were targeted.»
 
@@ -378,11 +379,12 @@ This helps identify potential brute-force activity.
 
 The simulated activity can be mapped to relevant MITRE ATT&CK concepts.
 
-Activity| ATT&CK Concept
-Network reconnaissance| Network Service Scanning
-Service enumeration| Network Service Scanning
-Repeated authentication attempts| Brute Force
-Unauthorized access attempt| Valid Accounts / Credential Access investigation
+| Activity | ATT&CK Concept |
+|---|---|
+| Network reconnaissance | Network Service Scanning |
+| Service enumeration | Network Service Scanning |
+| Repeated authentication attempts | Brute Force |
+| Unauthorized access attempt | Valid Accounts / Credential Access investigation |
 
 The exact ATT&CK mapping should be based on the evidence collected rather than assumed from the packet capture alone.
 
@@ -412,13 +414,13 @@ The exact ATT&CK mapping should be based on the evidence collected rather than a
 | Security Area | Before | After |
 |---|---|---|
 | Firewall | Inconsistent rules | UFW policy enforced |
-| Exposed Services | Multiple | Reduced SSH |
-| Default configuration | Hardened
-Root Login | Reviewed | 
-| Disabled Authentication | Reviewed | SSH keys preferred |
-| System Updates | Pending | Updated
-Network Monitoring |
-| Manual | TCPDump-based investigation Logging | Basic | Reviewed during investigation |
+| Exposed Services | Multiple | Reduced |
+| SSH | Default configuration | Hardened |
+| Root Login | Reviewed | Disabled |
+| Authentication | Reviewed | SSH keys preferred |
+| System Updates | Pending | Updated |
+| Network Monitoring | Manual | TCPDump-based investigation |
+| Logging | Basic | Reviewed during investigation |
 
 ---
 
@@ -486,19 +488,19 @@ Recommended evidence:
 
 TCPDump Capture
 
-"TCPDump Capture" (evidence/tcpdump-output.png)
+![TCPDump Capture](evidence/tcpdump-output.png)
 
 Wireshark Analysis
 
-"Wireshark Analysis" (evidence/wireshark-analysis.png)
+![Wireshark Analysis](evidence/wireshark-analysis.png)
 
 Firewall Configuration
 
-"Firewall Rules" (evidence/firewall-rules.png)
+![Firewall Rules](evidence/firewall-rules.png)
 
 Listening Services
 
-"Listening Ports" (evidence/listening-ports.png)
+![Listening Ports](evidence/listening-ports.png)
 
 ---
 
