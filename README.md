@@ -19,6 +19,7 @@ This project demonstrates a simulated network security incident investigation us
 
 The objective was to capture and analyze network traffic, identify suspicious communication patterns, investigate potential indicators of compromise, determine the likely attack behavior, and apply security-hardening measures to reduce the attack surface.
 
+<p align="center">
 The project follows a simplified SOC/Incident Response workflow:
 
 Network Traffic
@@ -38,6 +39,7 @@ Security Hardening
 Validation
       ↓
 Incident Report
+</p>
 
 ---
 
@@ -133,7 +135,7 @@ Traffic was then reviewed for unusual source/destination relationships, repeated
 
 ---
 
-🖥️ TCPDump Investigation
+## 🖥️ TCPDump Investigation
 
 1. Identify Network Interfaces
 
@@ -244,7 +246,7 @@ The server's attack surface was reduced through service and configuration harden
 
 ## 🧰 Security Hardening
 
-###1. Review Listening Services
+1. Review Listening Services
 
 sudo ss -tulnp
 
@@ -257,7 +259,7 @@ Unexpected services were investigated.
 
 ---
 
-###🔥 2. Configure UFW
+🔥 2. Configure UFW
 
 Check firewall status:
 
@@ -288,11 +290,11 @@ Verify:
 
 sudo ufw status numbered
 
-«Only expose services that are actually required.»
+<p>Only expose services that are actually required.</p>
 
 ---
 
-###🔐 3. SSH Hardening
+🔐 3. SSH Hardening
 
 Review SSH configuration:
 
@@ -317,7 +319,7 @@ sudo systemctl restart ssh
 
 ---
 
-###👤 4. User Account Review
+👤 4. User Account Review
 
 List local users:
 
@@ -331,7 +333,7 @@ Remove unnecessary accounts and ensure users have only the privileges required f
 
 ---
 
-###📦 5. System Updates
+📦 5. System Updates
 
 Update package information:
 
@@ -345,7 +347,7 @@ Security updates help reduce exposure to known vulnerabilities.
 
 ---
 
-###🧹 6. Disable Unnecessary Services
+🧹 6. Disable Unnecessary Services
 
 Identify active services:
 
@@ -361,7 +363,7 @@ sudo systemctl disable <service>
 
 ---
 
-###📊 7. Review Authentication Logs
+📊 7. Review Authentication Logs
 
 Ubuntu authentication logs can be examined with:
 
