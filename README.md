@@ -1,4 +1,4 @@
-# Incedent-Report
+# Incident-Report
 
 <div align="center">
 🔐 TCPDump Network Incident Investigation & Security Hardening
